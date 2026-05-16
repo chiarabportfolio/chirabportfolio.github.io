@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="32%" r="55%">
+      <stop offset="0%" stop-color="#C9A87C" stop-opacity="0.12"/>
+      <stop offset="50%" stop-color="#C9A87C" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#14110F" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vignette" cx="50%" cy="50%" r="75%">
+      <stop offset="60%" stop-color="#14110F" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.4"/>
+    </radialGradient>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Italianno&amp;family=Cormorant+Garamond:ital,wght@0,400;1,400;1,500&amp;family=Inter:wght@400;500&amp;display=swap');
+      .script { font-family: 'Italianno', 'Brush Script MT', 'Snell Roundhand', cursive; }
+      .serif  { font-family: 'Cormorant Garamond', 'Garamond', Georgia, serif; }
+      .sans   { font-family: 'Inter', 'Helvetica Neue', system-ui, -apple-system, sans-serif; }
+    </style>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="630" fill="#14110F"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+  <rect width="1200" height="630" fill="url(#vignette)"/>
+
+  <!-- Top-left editorial mark -->
+  <g>
+    <line x1="80" y1="80" x2="148" y2="80" stroke="#C9A87C" stroke-width="1" stroke-opacity="0.6"/>
+    <text x="164" y="85" class="sans" font-size="11" letter-spacing="3.5" font-weight="500" fill="#C9A87C">PORTFOLIO · 2026</text>
+  </g>
+
+  <!-- C.B. script logo -->
+  <text x="600" y="330" text-anchor="middle" class="script" font-size="280" fill="#C9A87C">C.B.</text>
+
+  <!-- Hairline divider under logo -->
+  <line x1="555" y1="378" x2="645" y2="378" stroke="#C9A87C" stroke-width="1" stroke-opacity="0.55"/>
+
+  <!-- Name -->
+  <text x="600" y="438" text-anchor="middle" class="sans" font-size="32" font-weight="500" letter-spacing="6" fill="#F2E8DD">CHIARA BARRETTA</text>
+
+  <!-- Role -->
+  <text x="600" y="488" text-anchor="middle" class="serif" font-style="italic" font-size="24" fill="#F2E8DD" fill-opacity="0.72">Web Designer &amp; Frontend Developer</text>
+
+  <!-- Bottom-right editorial mark -->
+  <g>
+    <text x="1036" y="555" text-anchor="end" class="sans" font-size="11" letter-spacing="3.5" font-weight="500" fill="#C9A87C">ROMA · IT</text>
+    <line x1="1052" y1="550" x2="1120" y2="550" stroke="#C9A87C" stroke-width="1" stroke-opacity="0.6"/>
+  </g>
+</svg>
